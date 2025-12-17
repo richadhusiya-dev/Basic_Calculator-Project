@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  background: radial-gradient(circle at top, #3d5b5d, #435371);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.container {
+  width: 300px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.screen {
+  height: 70px;
+  border-radius: 12px;
+  background: rgba(0,0,0,0.25);
+  color: #000000;
+  font-style: bold;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.results {
+  font-size: 28px;
+  text-align: right;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.keyboard {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.keyboard button {
+  height: 55px;
+  border: none;
+  border-radius: 14px;
+  font-size: 18px;
+  background: rgba(255,255,255,0.85);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.keyboard button:hover {
+  transform: translateY(-2px);
+  transition: all 0.2s ease-in-out;
+}
+
+.keyboard button:active {
+  transform: scale(0.95);
+}
+
+.operator {
+  background: #193474 !important;
+  color: white;
+}
+
+#dell {
+  background: #c00b0b !important;
+  color: white;
+}
